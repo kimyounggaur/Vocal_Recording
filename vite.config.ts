@@ -2,6 +2,6 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
-  base: '/Vocal_Recording/',
+  base: process.env.VERCEL ? '/' : '/Vocal_Recording/',
   plugins: [react()],
 })
